@@ -9,7 +9,7 @@
 
 - 🤝 I’m looking for help with **Quantum Field Theory in Curved Spacetime, Numerical Relativity and Advanced Scientific Computing**
 
-- 💬 Ask me about **Theoretical Physics, Mathogistics and Supply Chain Management**
+- 💬 Ask me about **Theoretical Physics, Mathematics, Logistics and Supply Chain Management**
 
 - 📫 How to reach me **shuvamdeb@gmail.com**
 
