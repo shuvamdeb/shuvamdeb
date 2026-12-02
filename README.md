@@ -25,7 +25,7 @@ Beyond academia, I co-founded D2Ex Private Limited, a logistics and supply chain
 - 🌱 Exploring: Quantum field theory in curved spacetime, quantum gravity and computational physics.
 - 🤝 Open to collaboration: Gravitation, mathematical physics, scientific computing and technology-driven entrepreneurship.
 - 💬 Ask me about: Theoretical physics, mathematics, business strategy, logistics and supply chain management.
-  ![image alt](https://github.com/shuvamdeb/shuvamdeb/blob/a4121e539753234a6b60dece4412e8665da9100c/633182285-d537a304-0f74-40ee-a665-daf499257f9b.png)
+![image alt](https://github.com/shuvamdeb/shuvamdeb/blob/a4121e539753234a6b60dece4412e8665da9100c/633182285-d537a304-0f74-40ee-a665-daf499257f9b.png)
 
 ## 🌌 Research interests
 
